@@ -1,5 +1,5 @@
 # 💫 About Me:
-¡Hola! 👋 Me llamo Mathias, tengo 33 años y soy un programador Full Stack junior de Chile. Me apasiona el desarrollo de software y tengo muchas ganas de crecer profesionalmente trabajando en proyectos desafiantes.<br><br>Mi motivación principal es crear soluciones tecnológicas que tengan un impacto positivo en la sociedad. Me interesa seguir aprendiendo cada día y colaborar con equipos donde pueda aportar con mis habilidades y seguir perfeccionándome en el mundo del desarrollo web y móvil.<br><br>Estoy siempre abierto a nuevas oportunidades, ideas y proyectos. ¡Conectemos y construyamos algo genial juntos!
+¡Hola! 👋 Me llamo Mathias,  soy un programador Full Stack de Chile. Me apasiona el desarrollo de software y tengo muchas ganas de crecer profesionalmente trabajando en proyectos desafiantes.<br><br>Mi motivación principal es crear soluciones tecnológicas que tengan un impacto positivo en la sociedad. Me interesa seguir aprendiendo cada día y colaborar con equipos donde pueda aportar con mis habilidades y seguir perfeccionándome en el mundo del desarrollo web y móvil.<br><br>Estoy siempre abierto a nuevas oportunidades, ideas y proyectos. ¡Conectemos y construyamos algo genial juntos!
 
 
 ## 🌐 Socials:
