@@ -6,7 +6,7 @@
 
 **Full Stack Developer · Cloud & Serverless · Ciberseguridad · Inteligencia Artificial aplicada**
 
-[![Email](assets/badges/email.svg)](mailto:mathias.jara@hotmail.com) [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/mathias-alejandro-jara-alvarado-47a786360) ![Ubicación](assets/badges/puerto-montt-chile.svg) ![Disponibilidad](assets/badges/disponibilidad-inmediata.svg)
+[![Email](assets/badges/email.svg)](mailto:mathias.jara@hotmail.com) [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/mathias-jara-alvarado-828a4a224) ![Ubicación](assets/badges/puerto-montt-chile.svg) ![Disponibilidad](assets/badges/disponibilidad-inmediata.svg)
 
 </div>
 
