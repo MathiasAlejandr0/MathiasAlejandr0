@@ -1,27 +1,109 @@
-# 💫 About Me:
-¡Hola! 👋 Me llamo Mathias,  soy un programador Full Stack de Chile. Me apasiona el desarrollo de software y tengo muchas ganas de crecer profesionalmente trabajando en proyectos desafiantes.<br><br>Mi motivación principal es crear soluciones tecnológicas que tengan un impacto positivo en la sociedad. Me interesa seguir aprendiendo cada día y colaborar con equipos donde pueda aportar con mis habilidades y seguir perfeccionándome en el mundo del desarrollo web y móvil.<br><br>Estoy siempre abierto a nuevas oportunidades, ideas y proyectos. ¡Conectemos y construyamos algo genial juntos!
+<div align="center">
 
+# Mathias Alejandro Jara Alvarado
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/mathias.alejandr0/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/mathias-alejandro-jara-alvarado-47a786360) 
+### Ingeniero en Informática · Duoc UC, Puerto Montt, Chile
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Apache Subversion](https://img.shields.io/badge/subversion-%23809CC9.svg?style=for-the-badge&logo=subversion&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=for-the-badge&logo=Prezi&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MathiasAlejandr0&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=MathiasAlejandr0&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MathiasAlejandr0&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Full Stack Developer · Cloud & Serverless · Ciberseguridad · Inteligencia Artificial aplicada**
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MathiasAlejandr0&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+[![Email](assets/badges/email.svg)](mailto:mathias.jara@hotmail.com) [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/mathias-alejandro-jara-alvarado-47a786360) ![Ubicación](assets/badges/puerto-montt-chile.svg) ![Disponibilidad](assets/badges/disponibilidad-inmediata.svg)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=MathiasAlejandr0&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=MathiasAlejandr0&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Sobre mí
+
+Ingeniero en Informática titulado en Duoc UC (Sede Puerto Montt, 2026), enfocado en desarrollo Full Stack, arquitectura Cloud/Serverless, ciberseguridad e inteligencia artificial aplicada.
+
+Cuento con experiencia práctica en el desarrollo y despliegue de aplicaciones web y móviles en producción: la plataforma **Suertu2s**, las plataformas web del grupo automotriz **RG Motors / Salgado Automotriz / Aunidades Chile** durante mi práctica profesional, y proyectos propios como **Mi Pabellón**. Mi formación se complementa con 33 certificaciones en ciberseguridad, cloud, inteligencia artificial y metodologías ágiles.
+
+Estoy disponible para oportunidades remotas, híbridas o presenciales, así como para proyectos freelance.
+
+---
+
+## Stack técnico
+
+**Frontend y móvil**
+
+![Next.js](assets/badges/nextjs.svg) ![React](assets/badges/react.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![Tailwind CSS](assets/badges/tailwind-css.svg) ![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) ![Flutter](assets/badges/flutter.svg) ![Dart](assets/badges/dart.svg) ![Android](assets/badges/android-java.svg)
+
+**Backend y bases de datos**
+
+![Node.js](assets/badges/nodejs.svg) ![Python](assets/badges/python.svg) ![PostgreSQL](assets/badges/postgresql.svg) ![Supabase](assets/badges/supabase.svg) ![Cloudflare Workers](assets/badges/cloudflare-workers.svg) ![Cloudflare D1](assets/badges/cloudflare-d1.svg) ![SQL](assets/badges/sql.svg) ![REST APIs](assets/badges/rest-apis.svg)
+
+**Cloud, DevOps y testing**
+
+![Microsoft Azure](assets/badges/microsoft-azure.svg) ![AWS](assets/badges/aws.svg) ![Vercel](assets/badges/vercel.svg) ![Cloudflare](assets/badges/cloudflare.svg) ![Docker](assets/badges/docker.svg) ![Git](assets/badges/git.svg) ![GitHub Actions](assets/badges/github-actions.svg) ![Playwright](assets/badges/playwright.svg) ![Vitest](assets/badges/vitest.svg) ![Linux](assets/badges/linux.svg)
+
+**Inteligencia artificial, ciberseguridad y metodologías**
+
+![Workers AI](assets/badges/workers-ai.svg) ![OWASP](assets/badges/owasp.svg) ![CCST](assets/badges/cisco-cybersecurity-ccst.svg) ![Ethical Hacking](assets/badges/ethical-hacking.svg) ![Scrum](assets/badges/scrum.svg)
+
+---
+
+## Certificaciones
+
+**33 certificaciones** emitidas por Microsoft, Cisco, AWS y Certiprof.
+
+| Área | Certificación | Emisor |
+| --- | --- | --- |
+| Ciberseguridad | Cisco Certified Support Technician Cybersecurity (CCST Cybersecurity) · Lifetime | Cisco |
+| Ciberseguridad | Lead Cybersecurity Professional Certification (LCSPC™) | Certiprof |
+| Ciberseguridad | Ethical Hacking Professional Certification (CEHPC™) | Certiprof |
+| Ciberseguridad | Ethical Hacker | Cisco |
+| Ciberseguridad | Cyber Threat Management | Cisco |
+| Ciberseguridad | Endpoint Security | Cisco |
+| Ciberseguridad | Network Defense | Cisco |
+| Ciberseguridad | Network Support and Security | Cisco |
+| Ciberseguridad | Cyber Security Foundation Professional Certification (CSFPC™) | Certiprof |
+| Ciberseguridad | Cybersecurity Awareness Professional Certification (CAPC) | Certiprof |
+| Ciberseguridad | Introduction to Cybersecurity | Cisco |
+| Redes | Networking Devices and Initial Configuration | Cisco |
+| Redes | Networking Basics | Cisco |
+| Redes | Introduction to IoT | Cisco |
+| Cloud | Microsoft Certified: Azure Fundamentals | Microsoft |
+| Cloud | Microsoft Certified: Azure Data Fundamentals | Microsoft |
+| Cloud | AWS Academy Graduate – Cloud Foundations | AWS |
+| DevOps y programación | DevOps Foundation Professional Certification (DFPC™) | Certiprof |
+| DevOps y programación | Python Essentials 1 | Cisco |
+| Datos | Introduction to Data Science | Cisco |
+| Inteligencia artificial | Microsoft Certified: Azure AI Fundamentals | Microsoft |
+| Inteligencia artificial | Artificial Intelligence Expert Certificate (CAIEC®) | Certiprof |
+| Inteligencia artificial | Artificial Intelligence Professional Certification (CAIPC®) | Certiprof |
+| Inteligencia artificial | AI Risk Manager Professional Certification (AIRMPC™) | Certiprof |
+| Inteligencia artificial | Generative AI Professional Certification (GAIPC™) | Certiprof |
+| Inteligencia artificial | Introduction to Modern AI | Cisco |
+| Gestión y agilidad | Software Project Leader Professional Certification (SPLPC™) | Certiprof |
+| Gestión y agilidad | Scrum Master Professional Certification (SMPC®) | Certiprof |
+| Gestión y agilidad | Scrum Product Owner Professional Certification (SPOPC®) | Certiprof |
+| Gestión y agilidad | Scrum Developer Professional Certification (SDPC™) | Certiprof |
+| Gestión y agilidad | Scrum Foundation Professional Certification (SFPC™) | Certiprof |
+| Gestión y agilidad | Design Thinking Professional Certification (DTPC®) | Certiprof |
+| Gestión y agilidad | Lifelong Learning 2026 | Certiprof |
+
+---
+
+## Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías | Enlaces |
+| --- | --- | --- | --- |
+| **Suertu2s** | Plataforma web Full Stack de comercio electrónico y sorteos, con panel de administración e integración de pagos. Desarrollo dentro del equipo del proyecto. | Next.js, TypeScript, Supabase, Vercel | [suertu2s.cl](https://suertu2s.cl) |
+| **Mi Pabellón** | Aplicación Android nativa con backend serverless para la gestión de cirugías, cobros y recordatorios. Incluye modo sin conexión, desbloqueo biométrico, notificaciones y actualizador integrado de la app. | Android (Java), Cloudflare Workers, D1, Workers AI | Repositorio privado |
+| **RG Motors** | Práctica profesional en el grupo automotriz: desarrollo, optimización y seguridad de la plataforma web comercial. | Next.js, TypeScript, Supabase, Vercel | [Repositorio](https://github.com/MathiasAlejandr0/RGmotors) · [Sitio](https://rg-motors.vercel.app) |
+| **Salgado Automotriz** | Práctica profesional en el grupo automotriz: plataforma web comercial con catálogo de vehículos y gestión de contenido. | TypeScript, Supabase, Vercel | [Repositorio](https://github.com/MathiasAlejandr0/salgadoautomotriz) · [Sitio](https://salgadoautomotriz.vercel.app) |
+| **Aunidades Chile** | Práctica profesional en el grupo automotriz: plataforma web comercial y sincronización de inventario. | TypeScript, Supabase, Vercel | [Repositorio](https://github.com/MathiasAlejandr0/UnidadesChile) · [Sitio](https://unidades-chile.vercel.app) |
+| **My Works App** | Proyecto de título: ecosistema multiplataforma de servicios con aplicación móvil, web y consola de escritorio. | Flutter, Dart, React, TypeScript, Supabase | [Repositorio](https://github.com/MathiasAlejandr0/MyWorksAppProyect) |
+
+---
+
+## Estadísticas de GitHub
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=MathiasAlejandr0&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="Estadísticas de GitHub de MathiasAlejandr0" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MathiasAlejandr0&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Lenguajes más utilizados" />
+
+<img src="https://streak-stats.demolab.com?user=MathiasAlejandr0&theme=tokyonight&hide_border=true" height="180" alt="Racha de contribuciones" />
+
+</div>
