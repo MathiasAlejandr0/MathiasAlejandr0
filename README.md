@@ -2,9 +2,9 @@
 
 # Mathias Alejandro Jara Alvarado
 
-### Ingeniero en Informática · Duoc UC, Puerto Montt, Chile
+### Ingeniero en Informática — Especialidad en Ciencia de Datos · Duoc UC, Puerto Montt, Chile
 
-**Full Stack Developer · Cloud & Serverless · Ciberseguridad · Inteligencia Artificial aplicada**
+**Full Stack Developer · Ciencia de Datos · Cloud & Serverless · Ciberseguridad · Inteligencia Artificial aplicada**
 
 [![Email](assets/badges/email.svg)](mailto:mathias.jara@hotmail.com) [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/mathias-alejandro-jara-alvarado-47a786360) ![Ubicación](assets/badges/puerto-montt-chile.svg) ![Disponibilidad](assets/badges/disponibilidad-inmediata.svg)
 
@@ -14,9 +14,9 @@
 
 ## Sobre mí
 
-Ingeniero en Informática titulado en Duoc UC (Sede Puerto Montt, 2026), enfocado en desarrollo Full Stack, arquitectura Cloud/Serverless, ciberseguridad e inteligencia artificial aplicada.
+Ingeniero en Informática con Especialidad en Ciencia de Datos, titulado en Duoc UC (Sede Puerto Montt, 2026), enfocado en desarrollo Full Stack, ciencia de datos y analítica, arquitectura Cloud/Serverless, ciberseguridad e inteligencia artificial aplicada.
 
-Cuento con experiencia práctica en el desarrollo y despliegue de aplicaciones web y móviles en producción: la plataforma **Suertu2s**, las plataformas web del grupo automotriz **RG Motors / Salgado Automotriz / Aunidades Chile** durante mi práctica profesional, y proyectos propios como **Mi Pabellón**. Mi formación se complementa con 33 certificaciones en ciberseguridad, cloud, inteligencia artificial y metodologías ágiles.
+Cuento con experiencia práctica en el desarrollo y despliegue de aplicaciones web y móviles en producción: la plataforma **Suertu2s**, las plataformas web del grupo automotriz **RG Motors / Salgado Automotriz / Aunidades Chile** durante mi práctica profesional, y proyectos propios como **Mi Pabellón**. Mi formación se complementa con 33 certificaciones en ciberseguridad, cloud, datos, inteligencia artificial y metodologías ágiles, entre ellas Microsoft Certified: Azure Data Fundamentals e Introduction to Data Science (Cisco).
 
 Estoy disponible para oportunidades remotas, híbridas o presenciales, así como para proyectos freelance.
 
